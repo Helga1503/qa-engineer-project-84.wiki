@@ -76,3 +76,17 @@
   actual-result: |
     На странице ничего не происходит.
 
+- summary: |
+    Не работает мультиязычность
+  environment: |
+    Версия 117.0.5938.150 (Официальная сборка), (64 бит)
+    ОС Windows 22H2
+  steps-to-reproduce: |
+    1. Зайти на страницу https://hexlet-products-store.vercel.app/
+    2. Нажать на кнопку "Language"
+    3. Нажать на "Russian"
+  expected-result: |
+    Происходит переход на русскую версию
+  actual-result: |
+    Ничего не происходит (не считая перевода шапки сайта)
+
